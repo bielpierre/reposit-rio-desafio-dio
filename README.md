@@ -1,2 +1,2 @@
-# reposit-rio-desafio-dio
+# repositório-desafio-dio
 Desafio de Projeto sobre Git/Github
